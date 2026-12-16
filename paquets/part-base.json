@@ -1,0 +1,24 @@
+[
+ {
+  "id": "base-qet",
+  "prefixes": [
+   "SIMELEC/qet/"
+  ],
+  "auDemarrage": true,
+  "fichier": "base-qet.zip",
+  "sha256": "b10c5fc7d70876361cb98ae424aeda909faa71784bee26d442415458bbd4ab12",
+  "taille": 20528921,
+  "nb": 189
+ },
+ {
+  "id": "base-bibliotheque",
+  "prefixes": [
+   "SIMELEC/bibliotheque-projet/"
+  ],
+  "auDemarrage": true,
+  "fichier": "base-bibliotheque.zip",
+  "sha256": "1a47693163c944e58db03fa5d1f71b79e4c03074bebce568b50d3966adbfacde",
+  "taille": 7981953,
+  "nb": 150
+ }
+]

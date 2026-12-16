@@ -1,0 +1,2143 @@
+{
+ "format": 1,
+ "genere": "2026-12-16T09:26:03Z",
+ "base": "https://raw.githubusercontent.com/Arduino15650/simelec-contenu/main/paquets/",
+ "paquets": [
+  {
+   "id": "base-qet",
+   "prefixes": [
+    "SIMELEC/qet/"
+   ],
+   "auDemarrage": true,
+   "fichier": "base-qet.zip",
+   "sha256": "b10c5fc7d70876361cb98ae424aeda909faa71784bee26d442415458bbd4ab12",
+   "taille": 20528921,
+   "nb": 189
+  },
+  {
+   "id": "base-bibliotheque",
+   "prefixes": [
+    "SIMELEC/bibliotheque-projet/"
+   ],
+   "auDemarrage": true,
+   "fichier": "base-bibliotheque.zip",
+   "sha256": "1a47693163c944e58db03fa5d1f71b79e4c03074bebce568b50d3966adbfacde",
+   "taille": 7981953,
+   "nb": 150
+  },
+  {
+   "id": "le-racine",
+   "fichiers": [
+    "LogEleec/05 - Démarrage direct 1 sens.pdf",
+    "LogEleec/05 - démarrage direct 1 sens_1.pdf",
+    "LogEleec/06 - Démarrage direct 2 sens.pdf",
+    "LogEleec/08 - Convoyeur chauffant.pdf",
+    "LogEleec/A_Exemple Création LogEleec.png",
+    "LogEleec/Aldes Connect Box 1.png",
+    "LogEleec/Aldes Connect Box 2.png",
+    "LogEleec/Aldes VMC EasyHOME 6.png",
+    "LogEleec/Aldes VMC EasyHOME 7.png",
+    "LogEleec/Aldes VMC EasyHOME 8.png",
+    "LogEleec/Aldes VMC EasyHOME 9.png",
+    "LogEleec/Aldes VMC EasyHOME V1.png",
+    "LogEleec/Aldes VMC EasyHOME V2.png",
+    "LogEleec/Aldes VMC EasyHOME V3.png",
+    "LogEleec/Aldes VMC EasyHOME V4 (1).png",
+    "LogEleec/Aldes VMC EasyHOME V4.png",
+    "LogEleec/Aldes VMC EasyHOME V5 Bornes.png",
+    "LogEleec/Aldes VMC EasyHOME V5.png",
+    "LogEleec/Appli Home + Control V1.png",
+    "LogEleec/BP-ARU-NC-2021.png",
+    "LogEleec/B_Exemple Création LogEleec.png",
+    "LogEleec/Boite-a-boutons-8-trous.png",
+    "LogEleec/CA 6117 Chauvin Arnoux.png",
+    "LogEleec/CA 8336 Chauvin Arnoux.png",
+    "LogEleec/C_Exemple Création LogEleec.png",
+    "LogEleec/Coffret PV AC Legrand.png",
+    "LogEleec/Coffret PV DC Legrand V1.png",
+    "LogEleec/Coffret PV DC Legrand V2.png",
+    "LogEleec/Commutateur.png",
+    "LogEleec/Contacteur Schneider LC1 D09 B7.png",
+    "LogEleec/Contacteur auxiliaire CAD32B7 Schneider.png",
+    "LogEleec/Contacteur auxiliaire CAD50B7 Schneider.png",
+    "LogEleec/Contacteur tétra LC1D098 Schneider.png",
+    "LogEleec/Contacteur-ABB-AF09-30-10-11.png",
+    "LogEleec/Contacteur-ABB-CA4-22M.png",
+    "LogEleec/Contacteur-ABB-TEF4-OFF.png",
+    "LogEleec/Contacteur-ABB-TEF4-ON.png",
+    "LogEleec/Diapositive1 (1).PNG",
+    "LogEleec/Diapositive1.PNG",
+    "LogEleec/Diapositive2.PNG",
+    "LogEleec/Diapositive3.PNG",
+    "LogEleec/Différentiel 3P+N legrand (1).png",
+    "LogEleec/Différentiel 3P+N legrand V2.png",
+    "LogEleec/Différentiel 3P+N legrand.png",
+    "LogEleec/Disjoncteur bipolaire 0.5A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 0.5A ON.png",
+    "LogEleec/Disjoncteur bipolaire 10A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 10A ON.png",
+    "LogEleec/Disjoncteur bipolaire 16A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 16A ON.png",
+    "LogEleec/Disjoncteur bipolaire 1A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 1A ON.png",
+    "LogEleec/Disjoncteur bipolaire 20A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 20A ON.png",
+    "LogEleec/Disjoncteur bipolaire 25A OFF (1).png",
+    "LogEleec/Disjoncteur bipolaire 25A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 25A ON.png",
+    "LogEleec/Disjoncteur bipolaire 2A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 2A ON.png",
+    "LogEleec/Disjoncteur bipolaire 32A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 32A ON (1).png",
+    "LogEleec/Disjoncteur bipolaire 32A ON.png",
+    "LogEleec/Disjoncteur bipolaire 3A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 3A ON.png",
+    "LogEleec/Disjoncteur bipolaire 40A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 40A ON.png",
+    "LogEleec/Disjoncteur bipolaire 4A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 4A ON.png",
+    "LogEleec/Disjoncteur bipolaire 50A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 50A ON.png",
+    "LogEleec/Disjoncteur bipolaire 63A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 63A ON.png",
+    "LogEleec/Disjoncteur bipolaire 6A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 6A ON (1).png",
+    "LogEleec/Disjoncteur bipolaire 6A ON.png",
+    "LogEleec/Disjoncteur bipolaire 8A OFF (1).png",
+    "LogEleec/Disjoncteur bipolaire 8A OFF.png",
+    "LogEleec/Disjoncteur bipolaire 8A ON.png",
+    "LogEleec/F03 Chauvin Arnoux.png",
+    "LogEleec/F11N Chauvin Arnoux.png",
+    "LogEleec/F15 Chauvin Arnoux.png",
+    "LogEleec/IMG_0299.JPG",
+    "LogEleec/IMG_0718.JPG",
+    "LogEleec/INTER SECTIO PV DC.png",
+    "LogEleec/Interrupteur unipolaire Legrand 0 927 85 Off.png",
+    "LogEleec/Interrupteur unipolaire Legrand 0 927 85 On.png",
+    "LogEleec/Legrand Celiane with netatmo WMC 0 677 61.png",
+    "LogEleec/Legrand Celiane with netatmo départ-arrivée 0  648 72.png",
+    "LogEleec/Legrand Celiane with netatmo prise control bornes 0  677 00.png",
+    "LogEleec/Legrand Module Control 4 121 81.png",
+    "LogEleec/Legrand micromodule 0 677 66 VMC connectÃ©e 2 vitesses V2 Bornes.png",
+    "LogEleec/Legrand micromodule 0 677 66 VMC connectée 2 vitesses V1.png",
+    "LogEleec/Legrand pince automatique colson.png",
+    "LogEleec/Licence BY NC ND.pdf",
+    "LogEleec/M221.PNG",
+    "LogEleec/MODULE PV1.png",
+    "LogEleec/MODULE PV2.png",
+    "LogEleec/MODULE PV3.png",
+    "LogEleec/Maquette.ep",
+    "LogEleec/Megger AVO835.png",
+    "LogEleec/Megger MFT1800.png",
+    "LogEleec/Megger TPT320 pointe.png",
+    "LogEleec/Megger TPT320.png",
+    "LogEleec/Minuterie Legrand 4 126 02.png",
+    "LogEleec/Moteur volet roulant V1.png",
+    "LogEleec/Moteur volet roulant V2.png",
+    "LogEleec/ONDUL V1.png",
+    "LogEleec/ONDUL V3.png",
+    "LogEleec/PARAFOUDRE PV AC.png",
+    "LogEleec/PARAFOUDRE PV DC.png",
+    "LogEleec/PV1 Face arrière.png",
+    "LogEleec/PV1 Face avant.png",
+    "LogEleec/PV10.png",
+    "LogEleec/PV11.png",
+    "LogEleec/PV12.png",
+    "LogEleec/PV13.png",
+    "LogEleec/PV14.png",
+    "LogEleec/PV15.png",
+    "LogEleec/PV3 Complet.png",
+    "LogEleec/PV4.png",
+    "LogEleec/PV5.png",
+    "LogEleec/PV6.png",
+    "LogEleec/PV7.png",
+    "LogEleec/PV8.png",
+    "LogEleec/PV9.png",
+    "LogEleec/Phoenix Contact - Nanoline.png",
+    "LogEleec/Platine-LogEleec-1-200x300.png",
+    "LogEleec/Platine-LogEleec-200x300.png",
+    "LogEleec/Platine.png",
+    "LogEleec/Prise modulaire legrand 0 042 80.png",
+    "LogEleec/Repère CAB 3 pour filerie 1,5mm² à  2,5mm² avec chiffre 0 noir.png",
+    "LogEleec/Repère CAB 3 pour filerie 1,5mm² à  2,5mm² avec chiffre 1 brun.png",
+    "LogEleec/Repère CAB 3 pour filerie 1,5mm² à  2,5mm² avec chiffre 2 rouge.png",
+    "LogEleec/Repère CAB 3 pour filerie 1,5mm² à  2,5mm² avec chiffre 3 orange.png",
+    "LogEleec/Repère CAB 3 pour filerie 1,5mm² à  2,5mm² avec chiffre 4 jaune.png",
+    "LogEleec/Repère CAB 3 pour filerie 1,5mm² à  2,5mm² avec chiffre 5 vert.png",
+    "LogEleec/Repère CAB 3 pour filerie 1,5mm² à  2,5mm² avec chiffre 6 bleu.png",
+    "LogEleec/Repère CAB 3 pour filerie 1,5mm² à  2,5mm² avec chiffre 7 violet.png",
+    "LogEleec/Repère CAB 3 pour filerie 1,5mm² à  2,5mm² avec chiffre 8 gris.png",
+    "LogEleec/Repère CAB 3 pour filerie 1,5mm² à  2,5mm² avec chiffre 9 blanc.png",
+    "LogEleec/SONOFF Ouvert.png",
+    "LogEleec/SONOFF fermé.png",
+    "LogEleec/Schneider NSYS3D8630 fermée.png",
+    "LogEleec/Schneider NSYS3D8630 ouvert.png",
+    "LogEleec/Support tableau 16 mdules 1 rangée.png",
+    "LogEleec/Support tableau 16 mdules.png",
+    "LogEleec/Sécurité PV Pompier.png",
+    "LogEleec/TP1 à compléter.png",
+    "LogEleec/TP2 à compléter.png",
+    "LogEleec/TP3 à compléter.png",
+    "LogEleec/TP4 à compléter.png",
+    "LogEleec/Tete Visc hexagonale plat.png",
+    "LogEleec/Vis empreinte Pozidriv.png",
+    "LogEleec/Vis empreinte cruciforme frearson.png",
+    "LogEleec/Vis à empreinte cruciforme (1).png",
+    "LogEleec/Vis à empreinte cruciforme.png",
+    "LogEleec/Vis à empreinte cruciforme2.png",
+    "LogEleec/Vis à empreinte étoile ou Torx.png",
+    "LogEleec/Vis à empreintes fendue ou plate.png",
+    "LogEleec/Vis à tête hexagonale creuse ou Allen.png",
+    "LogEleec/Vis à tête hexagonale.png",
+    "LogEleec/a_exemple création logeleec_1.png",
+    "LogEleec/aldes vmc easyhome 8_1.png",
+    "LogEleec/aldes vmc easyhome v1_1.png",
+    "LogEleec/boite-a-boutons-8-trous_1.png",
+    "LogEleec/bp-aru-nc-2021_1.png",
+    "LogEleec/ca 6117 chauvin arnoux_1.png",
+    "LogEleec/coffret pv dc legrand v2_1.png",
+    "LogEleec/contacteur auxiliaire cad32b7 schneider_1.png",
+    "LogEleec/contacteur auxiliaire cad50b7 schneider_1.png",
+    "LogEleec/contacteur tétra lc1d098 schneider_1.png",
+    "LogEleec/contacteur-abb-ca4-22m_1.png",
+    "LogEleec/crouzet minuterie BM1R16.png",
+    "LogEleec/diapositive2_1.png",
+    "LogEleec/différentiel 3p+n legrand v2_1.png",
+    "LogEleec/différentiel 3p+n legrand_1.png",
+    "LogEleec/disjoncteur bipolaire 10a on_1.png",
+    "LogEleec/disjoncteur bipolaire 16a off_1.png",
+    "LogEleec/disjoncteur bipolaire 16a on_1.png",
+    "LogEleec/disjoncteur bipolaire 1a off_1.png",
+    "LogEleec/disjoncteur bipolaire 1a on_1.png",
+    "LogEleec/disjoncteur bipolaire 20a off_1.png",
+    "LogEleec/disjoncteur bipolaire 25a off (1)_1.png",
+    "LogEleec/disjoncteur bipolaire 25a off_1.png",
+    "LogEleec/disjoncteur bipolaire 25a on_1.png",
+    "LogEleec/disjoncteur bipolaire 2a off_1.png",
+    "LogEleec/disjoncteur bipolaire 32a on (1)_1.png",
+    "LogEleec/disjoncteur bipolaire 4a on_1.png",
+    "LogEleec/disjoncteur bipolaire 50a off_1.png",
+    "LogEleec/disjoncteur bipolaire 50a on_1.png",
+    "LogEleec/disjoncteur bipolaire 63a off_1.png",
+    "LogEleec/disjoncteur bipolaire 6a on (1)_1.png",
+    "LogEleec/disjoncteur bipolaire 6a on_1.png",
+    "LogEleec/disjoncteur bipolaire 8a on_1.png",
+    "LogEleec/installation-de15-panneaux-solaire-1-onduleur-wks-et-une-batterie-LG_2_1.jpg",
+    "LogEleec/inter sectio pv dc_1.png",
+    "LogEleec/legrand celiane with netatmo départ-arrivée 0  648 72_1.png",
+    "LogEleec/licence by nc nd_1.pdf",
+    "LogEleec/megger avo835_1.png",
+    "LogEleec/megger mft1800_1.png",
+    "LogEleec/moteur volet roulant v1_1.png",
+    "LogEleec/ondul v1_1.png",
+    "LogEleec/ondul v3_1.png",
+    "LogEleec/panneau photovoltaique.png",
+    "LogEleec/panneau photovoltaique_1.png",
+    "LogEleec/parafoudre pv dc_1.png",
+    "LogEleec/parcours_utilisateur_contenu.pdf",
+    "LogEleec/patère legrand avec terre.png",
+    "LogEleec/platine-200x300.png",
+    "LogEleec/platine-LogEleec-201x300.png",
+    "LogEleec/prise modulaire legrand 0 042 80_1.png",
+    "LogEleec/pv1 face arrière_1.png",
+    "LogEleec/pv13_1.png",
+    "LogEleec/pv15_1.png",
+    "LogEleec/pv5_1.png",
+    "LogEleec/pv6_1.png",
+    "LogEleec/sonoff fermé_1.png",
+    "LogEleec/sonoff ouvert_1.png",
+    "LogEleec/symbole vue de face.png",
+    "LogEleec/symbole vue de face_1.png",
+    "LogEleec/sécurité pv pompier_1.png",
+    "LogEleec/tete visc hexagonale plat_1.png",
+    "LogEleec/tp1 à compléter_1.png",
+    "LogEleec/tp2 à compléter_1.png",
+    "LogEleec/tp3 à compléter_1.png",
+    "LogEleec/tp4 à compléter_1.png",
+    "LogEleec/ventilation alternée.pdf",
+    "LogEleec/vis empreinte cruciforme frearson_1.png",
+    "LogEleec/vis empreinte pozidriv_1.png",
+    "LogEleec/vis à empreintes fendue ou plate_1.png",
+    "LogEleec/vis à tête hexagonale creuse ou allen_1.png"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-racine.zip",
+   "sha256": "97a909d3d5599d7395a5db628b258ad180856c47e0f3baf7d46dd8486affaf9a",
+   "taille": 24774601,
+   "nb": 231
+  },
+  {
+   "id": "le-b31eafe54e",
+   "dossier": "Alarmes",
+   "prefixes": [
+    "LogEleec/Alarmes/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-b31eafe54e.zip",
+   "sha256": "ac621b11e1689a0f63b771349f8f138cfdb47b3c28ae3d48b5019cff427866a7",
+   "taille": 528538,
+   "nb": 30
+  },
+  {
+   "id": "le-f0e1484b76",
+   "dossier": "Alarmes - Incendie - Intrusion",
+   "prefixes": [
+    "LogEleec/Alarmes - Incendie - Intrusion/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f0e1484b76.zip",
+   "sha256": "bd7f6ba4d8e5cbfe66733eed8612db8f623973fb0fcd286a1f5588444901c25f",
+   "taille": 308583,
+   "nb": 16
+  },
+  {
+   "id": "le-46dffe64af",
+   "dossier": "Alimentations - Transformateur",
+   "prefixes": [
+    "LogEleec/Alimentations - Transformateur/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-46dffe64af.zip",
+   "sha256": "885f3bb1de923cfa644cb9e0790c9e54196e5f2de750cdd9aeb1ec7461821dd7",
+   "taille": 16918338,
+   "nb": 42
+  },
+  {
+   "id": "le-a7381d08ea",
+   "dossier": "Alimentations transfo",
+   "prefixes": [
+    "LogEleec/Alimentations transfo/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-a7381d08ea.zip",
+   "sha256": "da810fabd811e6e432d2e53d609e231e0f98aa9a46807bbe755ac04361369e63",
+   "taille": 1176612,
+   "nb": 30
+  },
+  {
+   "id": "le-417fe8e6ca",
+   "dossier": "Ampoules - Tubes",
+   "prefixes": [
+    "LogEleec/Ampoules - Tubes/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-417fe8e6ca.zip",
+   "sha256": "bd2907e024b856f0e64181fdb840a0732afc91bc0ae2544b7ecbe4f21ebd2635",
+   "taille": 1918081,
+   "nb": 65
+  },
+  {
+   "id": "le-72429420d8",
+   "dossier": "Appel infirmière Legrand",
+   "prefixes": [
+    "LogEleec/Appel infirmière Legrand/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-72429420d8.zip",
+   "sha256": "c94eefe9c3216633dddf2d6d2e3a7b9276a28ae2ad465381dd9831b775aed11e",
+   "taille": 46362755,
+   "nb": 45
+  },
+  {
+   "id": "le-f151c24700",
+   "dossier": "Arbres",
+   "prefixes": [
+    "LogEleec/Arbres/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f151c24700.zip",
+   "sha256": "fb082235fe432950638a1920deb5f4390f4ce313ccb15419833cdb434280a0c7",
+   "taille": 719848,
+   "nb": 6
+  },
+  {
+   "id": "le-2e8bb6cb85",
+   "dossier": "Automates",
+   "prefixes": [
+    "LogEleec/Automates/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-2e8bb6cb85.zip",
+   "sha256": "ec63bbf64445ba5567bc54b945c8d475fa3264b74ee648cc6f7ebdfdbbc365fe",
+   "taille": 16483220,
+   "nb": 125
+  },
+  {
+   "id": "le-2f0dd0426a",
+   "dossier": "Autres",
+   "prefixes": [
+    "LogEleec/Autres/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-2f0dd0426a.zip",
+   "sha256": "9c07d2155f4f83e3e63480e0ac4f4347e530faf8033ed42e696b77a890014f27",
+   "taille": 2657251,
+   "nb": 30
+  },
+  {
+   "id": "le-08034e4e62",
+   "dossier": "BAES - Gamme Legrand",
+   "prefixes": [
+    "LogEleec/BAES - Gamme Legrand/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-08034e4e62.zip",
+   "sha256": "e9921c1d2392fd8daf735ea2367912d97f722a799732d8c9130e4c4905ddf3db",
+   "taille": 3633153,
+   "nb": 20
+  },
+  {
+   "id": "le-c93d9ee9bc",
+   "dossier": "Boite à boutons",
+   "prefixes": [
+    "LogEleec/Boite à boutons/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-c93d9ee9bc.zip",
+   "sha256": "eac6f5b635de9643bfc3e929ec12cdcf10a4dc5ac84ade3184b3a4a93e422f0d",
+   "taille": 731308,
+   "nb": 13
+  },
+  {
+   "id": "le-197202c7a0",
+   "dossier": "Boites de dérivation",
+   "prefixes": [
+    "LogEleec/Boites de dérivation/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-197202c7a0.zip",
+   "sha256": "283c62485107e29bf853038cb629e95660f96ddcd8f8a0ef425d11acd0baef55",
+   "taille": 697360,
+   "nb": 9
+  },
+  {
+   "id": "le-a2828d962b",
+   "dossier": "Borne de recharge",
+   "prefixes": [
+    "LogEleec/Borne de recharge/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-a2828d962b.zip",
+   "sha256": "a9a73a3ac86cc2c11e02743fa2fd624a269e780bca3af4e00aa312feef2e1b92",
+   "taille": 81730,
+   "nb": 3
+  },
+  {
+   "id": "le-2136aeed4d",
+   "dossier": "Borniers",
+   "prefixes": [
+    "LogEleec/Borniers/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-2136aeed4d.zip",
+   "sha256": "ae1ce0c980cc04944d7b9b28254d7d43ef4e16c916826f9e9376080e75c1a141",
+   "taille": 4995070,
+   "nb": 64
+  },
+  {
+   "id": "le-2bfc875800",
+   "dossier": "Borniers - Connecteurs - Peignes",
+   "prefixes": [
+    "LogEleec/Borniers - Connecteurs - Peignes/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-2bfc875800.zip",
+   "sha256": "1bd714d8c4a5a119d8fe66f759f856c85a87ec1cc949173f8a8eed3db4378fff",
+   "taille": 33189404,
+   "nb": 114
+  },
+  {
+   "id": "le-29993b19ff",
+   "dossier": "Boutons commutateurs",
+   "prefixes": [
+    "LogEleec/Boutons commutateurs/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-29993b19ff.zip",
+   "sha256": "0edad871f1b6838b8de4aa6a240ef86580b7d441936c990a3eeb8bd4c472330e",
+   "taille": 354693,
+   "nb": 54
+  },
+  {
+   "id": "le-3e0621b176-1",
+   "dossier": "Bus SCS",
+   "fichiers": [
+    "LogEleec/Bus SCS/Démo Bibli MyHome (Petit).png",
+    "LogEleec/Bus SCS/Démo Bibli MyHome.png",
+    "LogEleec/Bus SCS/Démo Borniers MyEleec - Cavalliers Bus SCS V1.png",
+    "LogEleec/Bus SCS/Démo Borniers MyEleec - Cavalliers Bus SCS V2.png",
+    "LogEleec/Bus SCS/Démo Borniers MyEleec - Cavalliers Bus SCS V3.png",
+    "LogEleec/Bus SCS/Legrand Biticino Actionneur 2 relais indépendants gestion de température MyHOME_Up - ART.F430_2.png",
+    "LogEleec/Bus SCS/Legrand Biticino Actionneur 4 relais indépendants gestion de température MyHOME_Up - ART.F430_4.png",
+    "LogEleec/Bus SCS/Legrand Biticino Actionneur MyHOME_Up 2 relais pour gestion avancée volets motorisés - ART.F401.png"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-3e0621b176-1.zip",
+   "sha256": "0a55f895dbf931384762fd22dbdc5c7b710481c685f2382c019b8c8f8b9f299a",
+   "taille": 83605281,
+   "nb": 8
+  },
+  {
+   "id": "le-3e0621b176-2",
+   "dossier": "Bus SCS",
+   "fichiers": [
+    "LogEleec/Bus SCS/Legrand Biticino Actionneur modulaire 1 relais NF pour éclairage MyHOME_Up - ART.F411_1NC.png",
+    "LogEleec/Bus SCS/Legrand Biticino Actionneur modulaire 3 relais indépendants et 2 sorties 0V à 10V MyHOME_Up - F430R3V10.png",
+    "LogEleec/Bus SCS/Legrand Biticino Actionneur modulaire 8 relais indépendants gestion de température MyHOME_Up - F430R8.png",
+    "LogEleec/Bus SCS/Legrand Biticino Actionneur variateur modulaire MyHOME_Up ballast - ART.F413N.png",
+    "LogEleec/Bus SCS/Legrand Biticino Contrôleur modulaire multi-applications volets roulants et moteurs MyHOME_Up - ART.F411_4.png",
+    "LogEleec/Bus SCS/Legrand Biticino Contrôleur modulaire multi-applications volets roulants et moteurs MyHOME_Up - F411U2.png",
+    "LogEleec/Bus SCS/Legrand Biticino Interface modulaire BUS-BUS pour extension d'installation ART.F422.png",
+    "LogEleec/Bus SCS/Legrand Biticino Interface modulaire BUS-BUS pour extension d_installation ART.F422.png",
+    "LogEleec/Bus SCS/Legrand Biticino Module de scénarios MyHOME - ART.F420.png",
+    "LogEleec/Bus SCS/Legrand Biticino Variateur MyHOME 1000 VA - 230 V - F414.png",
+    "LogEleec/Bus SCS/Legrand Borniers SCS - produits avec 2 cavaliers V1.png",
+    "LogEleec/Bus SCS/Legrand Borniers SCS - produits avec 2 cavaliers V2.png",
+    "LogEleec/Bus SCS/Legrand Borniers SCS - produits avec 3 cavaliers V1.png",
+    "LogEleec/Bus SCS/Legrand Borniers SCS - produits avec 3 cavaliers V2.png",
+    "LogEleec/Bus SCS/Legrand Borniers SCS - produits avec 4 cavaliers V1.png",
+    "LogEleec/Bus SCS/Legrand Borniers SCS - produits avec 4 cavaliers V2.png",
+    "LogEleec/Bus SCS/Legrand Borniers SCS - produits avec 5 cavaliers V1.png",
+    "LogEleec/Bus SCS/Legrand Borniers SCS - produits avec 5 cavaliers V2.png",
+    "LogEleec/Bus SCS/Legrand Borniers SCS - produits avec 6 cavaliers V1.png",
+    "LogEleec/Bus SCS/Legrand Borniers SCS - produits avec 6 cavaliers V2.png",
+    "LogEleec/Bus SCS/Legrand Interface scs - scs (extension) lexic - 035 62.png",
+    "LogEleec/Bus SCS/Legrand Passerelle de programmation modulaire MyHOME - BTMYHOMESERVER1.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage 0.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage 1.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage 2.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage 3.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage 4.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage 5.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage 6.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage 7.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage 8.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage 9.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage AMB.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage AUX.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage CEN.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage Flêches M et D - Lettre M.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage Flêches M et D.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage GER.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage GR.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage JMP.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage O-I.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage OFF.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage ON.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage PUL.png",
+    "LogEleec/Bus SCS/Legrand cavalier de configuration pour système BUS avec marquage SLA.png",
+    "LogEleec/Bus SCS/legrand borniers scs - produits avec 3 cavaliers v2_1.png",
+    "LogEleec/Bus SCS/legrand borniers scs - produits avec 6 cavaliers v1_1.png"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-3e0621b176-2.zip",
+   "sha256": "28db5854f4d6028d7a1fb3d71a109c62b1c0cc110c6aa5f9aa0730780bd566a0",
+   "taille": 27113371,
+   "nb": 47
+  },
+  {
+   "id": "le-6cae94c909",
+   "dossier": "Cadenas consignation",
+   "prefixes": [
+    "LogEleec/Cadenas consignation/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-6cae94c909.zip",
+   "sha256": "325e52b8e9c20facd48e87b40794cff11f2b1dbefb25a16e701402cfbca32198",
+   "taille": 3753382,
+   "nb": 33
+  },
+  {
+   "id": "le-d32548e76d",
+   "dossier": "Caisse à outils",
+   "prefixes": [
+    "LogEleec/Caisse à outils/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-d32548e76d.zip",
+   "sha256": "7a719246fbd435a7ad7e58e52f0bf96c6679d227cd1b4a44ebdf4326c4bf31a9",
+   "taille": 6392469,
+   "nb": 36
+  },
+  {
+   "id": "le-092c806cb0",
+   "dossier": "Capteurs - Détecteurs - FdC",
+   "prefixes": [
+    "LogEleec/Capteurs - Détecteurs - FdC/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-092c806cb0.zip",
+   "sha256": "6f1812320e2b16aded97b7db296648a512864e969d7d00f0d4e922dbaea68d85",
+   "taille": 3907662,
+   "nb": 66
+  },
+  {
+   "id": "le-8836232c89",
+   "dossier": "Capteurs détecteurs",
+   "prefixes": [
+    "LogEleec/Capteurs détecteurs/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-8836232c89.zip",
+   "sha256": "0e46a1069556ab84f3c299234793534ab7c9d46bf9336c865ceea4e2e73833f3",
+   "taille": 1271291,
+   "nb": 22
+  },
+  {
+   "id": "le-0b27528063",
+   "dossier": "Celiane with Netatmo",
+   "prefixes": [
+    "LogEleec/Celiane with Netatmo/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-0b27528063.zip",
+   "sha256": "39e1bbae5fd9c807f1e8ff5dec9032ee64d08824b9f4aa74606a90e77edf3476",
+   "taille": 3318829,
+   "nb": 38
+  },
+  {
+   "id": "le-128be3b8c9",
+   "dossier": "Chemins de câble",
+   "prefixes": [
+    "LogEleec/Chemins de câble/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-128be3b8c9.zip",
+   "sha256": "1bf9c1628bf1e04afd0ab6f47cba316959c8e562c3d091ed4c24b86497b35057",
+   "taille": 591496,
+   "nb": 17
+  },
+  {
+   "id": "le-5d991a3542",
+   "dossier": "Coffrets et armoires électriques",
+   "prefixes": [
+    "LogEleec/Coffrets et armoires électriques/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-5d991a3542.zip",
+   "sha256": "5a7730fb000bb567610ef82730b681bd1ba02f389f1169d0559095ca3bc21d7d",
+   "taille": 174181,
+   "nb": 5
+  },
+  {
+   "id": "le-0f3e67b38d",
+   "dossier": "Commande industrielle",
+   "prefixes": [
+    "LogEleec/Commande industrielle/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-0f3e67b38d.zip",
+   "sha256": "bbcc176b266083dd136afe0524eb4dc123dfa5180c75e854263947fa87b98372",
+   "taille": 1655638,
+   "nb": 39
+  },
+  {
+   "id": "le-56c92feb22",
+   "dossier": "Commande industrielle - Boutons BP - Commutateurs",
+   "prefixes": [
+    "LogEleec/Commande industrielle - Boutons BP - Commutateurs/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-56c92feb22.zip",
+   "sha256": "055091773e26661b714c38de16acf60d174be1955819886689d12e25b409c224",
+   "taille": 3743181,
+   "nb": 139
+  },
+  {
+   "id": "le-d62c1f573b",
+   "dossier": "Commande industrielle - Contacteurs - Tempos",
+   "prefixes": [
+    "LogEleec/Commande industrielle - Contacteurs - Tempos/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-d62c1f573b.zip",
+   "sha256": "169d8ee27ddea1d72cc26dc1266c435d16323956cd26707e0b57c8420a32911d",
+   "taille": 11366073,
+   "nb": 99
+  },
+  {
+   "id": "le-a59b3adb9e",
+   "dossier": "Commande industrielle - Platine - Grille",
+   "prefixes": [
+    "LogEleec/Commande industrielle - Platine - Grille/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-a59b3adb9e.zip",
+   "sha256": "d04aa785fc526b4397cbaaec9c4d406215361afa1fe95a81f978889faba4e618",
+   "taille": 331968,
+   "nb": 15
+  },
+  {
+   "id": "le-a03b3132f4",
+   "dossier": "Commande industrielle - Protections",
+   "prefixes": [
+    "LogEleec/Commande industrielle - Protections/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-a03b3132f4.zip",
+   "sha256": "1df2c0e91cacf7481cfae4b8527b4e606e0e6e678454cc9bf7045eacd73da01b",
+   "taille": 65209245,
+   "nb": 465
+  },
+  {
+   "id": "le-81606f77e2",
+   "dossier": "Commande industrielle - Voyants - Signalisation",
+   "prefixes": [
+    "LogEleec/Commande industrielle - Voyants - Signalisation/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-81606f77e2.zip",
+   "sha256": "6b11a82274568b10d05d3be3e18d74ab0972ed6df62b53af577cedc965bc22d4",
+   "taille": 8043625,
+   "nb": 138
+  },
+  {
+   "id": "le-ff29f28cb6",
+   "dossier": "Commande tertiaire",
+   "prefixes": [
+    "LogEleec/Commande tertiaire/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-ff29f28cb6.zip",
+   "sha256": "83b8a12940a86187bea6ec3d48ae43ed1117bc86b183a778e9b08b25001a0eae",
+   "taille": 13879794,
+   "nb": 190
+  },
+  {
+   "id": "le-1adff85230",
+   "dossier": "Commande tertiaire - Aldes EasyHome",
+   "prefixes": [
+    "LogEleec/Commande tertiaire - Aldes EasyHome/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-1adff85230.zip",
+   "sha256": "e06b2a0145b4d4202b78c7c32bac8a63a745730a9bde3674971c43ddf4c857fd",
+   "taille": 10257925,
+   "nb": 21
+  },
+  {
+   "id": "le-f99f23cc63",
+   "dossier": "Commande tertiaire - Gamme Bticino Living Now",
+   "prefixes": [
+    "LogEleec/Commande tertiaire - Gamme Bticino Living Now/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f99f23cc63.zip",
+   "sha256": "440f60c04b7467104c4d0b178a9bc302b12feefe3c7cd78f8a95dfeb9bbefb85",
+   "taille": 3343566,
+   "nb": 80
+  },
+  {
+   "id": "le-2f535b0dd0-1",
+   "dossier": "Commande tertiaire - Gamme Celiane with Netatmo",
+   "fichiers": [
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Appli Home + Control V1.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Appli Home + Control V2.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Appli Home + Control.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Appli Home + security.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/BTicino 300X V1.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/BTicino 300X V1AR.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/BTicino 300X V1AV.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/BTicino 300X V2AV.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO V2 blanc bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO V2 bornes (1).png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO V2 bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO V2.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO V3 blanc bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO V3 bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO V3.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO blanc V2.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO blanc V3.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO blanc bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO blanc.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra Extérieure Intelligente avec sirène NOC-S-PRO.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra intérieur intelligente connectée Netatmo NSC-PRO alimentation.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Caméra intérieur intelligente connectée Netatmo NSC-PRO.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Détecteur d'ouverture intelligent Netatmo NSC-PRO.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Détecteur d_ouverture intelligent Netatmo NSC-PRO.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Kit portier connecté Classe 300EOS with Netatmo poste extérieur bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Kit portier connecté Classe 300EOS with Netatmo poste extérieur gris bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Kit portier connecté Classe 300EOS with Netatmo poste extérieur gris.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Kit portier connecté Classe 300EOS with Netatmo poste extérieur.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Kit portier connecté Classe 300EOS with Netatmo poste intérieur (1).png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Kit portier connecté Classe 300EOS with Netatmo poste intérieur bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Kit portier connecté Classe 300EOS with Netatmo poste intérieur.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane Self-e sans fil sans pile 4 scénarios 0 677 55L .png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane Self-e sans fil sans pile volets roulants 0 676 46L .png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane prise et USB C V1.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane prise et USB C V2.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane prise et USB C bornes V1.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo WMC 0 677 61.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo départ-arrivée 0  648 72.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo départ-arrivée 0  677 00.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo inter avec neutre 0 677 97.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo inter avec neutre Bornes 0 677 97.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo inter double avec neutre 0 677 22.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo inter double avec neutre Bornes 0 677 22.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo inter sans neutre 0 677 21 Bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo inter sans neutre 0 677 21.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo lever-coucher 0 648 84.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo prise 2P+T 0 677 25.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo prise 2P+T bornes 0 677 25.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo prise control 0  677 00.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo prise control bornes 0  677 00.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo prise mobile 0 648 87.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo sans fil 4 scénarios 0 677 55.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo sortie de câble 0 648 79.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo sortie de câble bornes 0 648 79.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Celiane with netatmo volet roulantn 0 676 46.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Interrupteur VMC Céliane - 0 680 61 bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Interrupteur VMC Céliane - 0 680 61.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Interrupteur volets roulants Céliane - 0 997 40 bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Interrupteur volets roulants Céliane - 0 997 40.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Micromodule VR with netatmo  0 676 97.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Micromodule éclairage connecté with netatmo 0 648 88.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Modul'up with netatmo  DCL 0 885 21 Bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Modul'up with netatmo  DCL 0 885 21.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Modul_up with netatmo  DCL 0 885 21 Bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Modul_up with netatmo  DCL 0 885 21.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Passerelle Bubendorff iDiamant with Netatmo BU050610.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand Télérupteur Connecté Drivia 4 121 70.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand compensateur actif 0 401 49.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Legrand with netatmo télécommande de poche connectée 0 676 95.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Module de carillon Sonnette Vidéo intelligente connectée Netatmo NDB-PRO V1.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Module de carillon Sonnette Vidéo intelligente connectée Netatmo NDB-PRO V2.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Module de carillon Sonnette Vidéo intelligente connectée Netatmo NDB-PRO.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Netatmo capteur de qualité de l'air intelligent V1.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Netatmo capteur de qualité de l'air intelligent V2.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Netatmo capteur de qualité de l_air intelligent V1.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Netatmo capteur de qualité de l_air intelligent V2.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Netatmo thermostat intelligent.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Netatmo thermostat modulant intelligent.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Netatmo vanne thermostatique connectée.png"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-2f535b0dd0-1.zip",
+   "sha256": "6caa1e3a2ca8c38cdd241753bd1b6bb7c2f804a45a96ee5f001c47af6dc592cb",
+   "taille": 82960594,
+   "nb": 80
+  },
+  {
+   "id": "le-2f535b0dd0-2",
+   "dossier": "Commande tertiaire - Gamme Celiane with Netatmo",
+   "fichiers": [
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Sirène intérieur pour caméra intelligente connectée Netatmo NSC-PRO.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Sonnette Vidéo intelligente connectée Netatmo NDB-PRO bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Sonnette Vidéo intelligente connectée Netatmo NDB-PRO.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Station météo Netatmo V1.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Station météo Netatmo V2.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Station météo Netatmo module aditionnel V1.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Station météo Netatmo module aditionnel V2.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Thermostat connectÃ© Smarther with Netatmo 0 490 39 V2 bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Thermostat connectÃ© Smarther with Netatmo 0 490 39 V2.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Thermostat connecté Smarther with Netatmo 0 490 39 V1 bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Celiane with Netatmo/Thermostat connecté Smarther with Netatmo 0 490 39 V1.png"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-2f535b0dd0-2.zip",
+   "sha256": "4b1a62653622c5cde4cfe2590c3c39bcfee1d1c1539503d6bf990fc1c461c262",
+   "taille": 25253323,
+   "nb": 11
+  },
+  {
+   "id": "le-c2c3c9a6e4",
+   "dossier": "Commande tertiaire - Gamme Céliane",
+   "prefixes": [
+    "LogEleec/Commande tertiaire - Gamme Céliane/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-c2c3c9a6e4.zip",
+   "sha256": "238cea5a993c66d1aa6595a38e59658b06ccf6e70f02d6103f272946cda79486",
+   "taille": 20549966,
+   "nb": 174
+  },
+  {
+   "id": "le-a5a23c8dd6",
+   "dossier": "Commande tertiaire - Gamme Dooxie",
+   "prefixes": [
+    "LogEleec/Commande tertiaire - Gamme Dooxie/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-a5a23c8dd6.zip",
+   "sha256": "cddb290c0d06dafbd55422311caf14913a1456653edba57b4e70271b6df2a6d0",
+   "taille": 8747103,
+   "nb": 54
+  },
+  {
+   "id": "le-715c76fa05",
+   "dossier": "Commande tertiaire - Gamme Dooxie with Netatmo",
+   "prefixes": [
+    "LogEleec/Commande tertiaire - Gamme Dooxie with Netatmo/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-715c76fa05.zip",
+   "sha256": "7b89efba463611d76f53d40dd3f5fa000e8bcb36f8db09fdb7d28b691b286023",
+   "taille": 2449602,
+   "nb": 15
+  },
+  {
+   "id": "le-1d07470795",
+   "dossier": "Commande tertiaire - Gamme Mosaic",
+   "prefixes": [
+    "LogEleec/Commande tertiaire - Gamme Mosaic/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-1d07470795.zip",
+   "sha256": "67c4bfb6a51655042a15dcf296497b66a46bb51a6947209c54a62239a5b0b768",
+   "taille": 14018858,
+   "nb": 116
+  },
+  {
+   "id": "le-a908226f20",
+   "dossier": "Commande tertiaire - Gamme Mosaic with Netatmo",
+   "prefixes": [
+    "LogEleec/Commande tertiaire - Gamme Mosaic with Netatmo/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-a908226f20.zip",
+   "sha256": "8a4da9f96dd9a481f14b993dfb1866e47df6c70537781ff4b809029e9c6014f3",
+   "taille": 2349068,
+   "nb": 19
+  },
+  {
+   "id": "le-10a6ad6542",
+   "dossier": "Commande tertiaire - Gamme Odace",
+   "prefixes": [
+    "LogEleec/Commande tertiaire - Gamme Odace/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-10a6ad6542.zip",
+   "sha256": "89c6a9374592603d616f9521225792eaa46b9d45cbf967c8aad00dce180070d8",
+   "taille": 3929321,
+   "nb": 28
+  },
+  {
+   "id": "le-fabed68c95-1",
+   "dossier": "Commande tertiaire - Gamme Ovalis",
+   "fichiers": [
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis -Old Poussoir porte étiquette anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis -Old Poussoir porte étiquette anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis -Old Poussoir porte étiquette anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis -Old Poussoir porte étiquette anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis -Old Poussoir porte étiquette.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Bouton-Poussoir antibactériens bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Bouton-Poussoir bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Bouton-Poussoir lumineux led bleu bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Bouton-Poussoir lumineux led bleu.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Bouton-Poussoir porte étiquette anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Bouton-Poussoir porte étiquette anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Bouton-Poussoir porte étiquette bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Bouton-Poussoir porte étiquette.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Bouton-poussoir Anthracite lumineux led bleu bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Combi 2P+T affleurante- chargeur USB C anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Combi 2P+T affleurante- chargeur USB C anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Combi 2P+T affleurante- chargeur USB C bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Combi 2P+T affleurante- chargeur USB C.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Commande VMC anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Commande VMC anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Commande VMC bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Commande VMC.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Commande volet roulant anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Commande volet roulant anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Commande volet roulant antibactériens bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Commande volet roulant antibactériens.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Commande volet roulant bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Commande volet roulant.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double Va-et-Vient anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double Va-et-Vient anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double Va-et-Vient antibactériens bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double Va-et-Vient antibactériens.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double Va-et-Vient bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double Va-et-Vient.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double bouton-poussoir anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double bouton-poussoir bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A 7.5W +C 45W anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A 7.5W +C 45W anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A 7.5W +C 45W bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A 7.5W +C 45W.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A+A anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A+A anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A+A bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A+A.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A+C anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A+C anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A+C bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB A+C.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB C 65W anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB C 65W anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB C 65W bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Double chargeur USB C 65W.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Détecteur de présence et mouvement 3 fils anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Détecteur de présence et mouvement 3 fils anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Détecteur de présence et mouvement 3 fils blanc bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Détecteur de présence et mouvement 3 fils blanc.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T Anthracite affleurante bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T Anthracite affleurante.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T Anthracite puits bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T Anthracite puits.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T affleurante antibactériens bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T affleurante antibactériens.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T affleurante bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T affleurante.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T puits antibactÃ©riens.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T puits antibactériens bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T puits antibactériens.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T puits bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- PC 2P+T puits.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Prise RJ 45 cat 6 STP anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Prise RJ 45 cat 6 STP antibactériens.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Prise RJ 45 cat 6 STP.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Sortie de câble 16A anthracite bornes V1.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Sortie de câble 16A anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Sortie de câble 16A anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Sortie de câble 16A blanc bornes V1.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Sortie de câble 16A blanc bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Sortie de câble 16A blanc.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va et vient - Bouton-poussoir bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va et vient - bouton-poussoir anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient Anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient Anthracite lumineux led bleu bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient Anthracite lumineux led bleu.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient Anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient anti-bactérien bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient anti-bactérien.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient antibactériens lumineux led bleu bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient antibactériens lumineux led bleu.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient lumineux led bleu bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient lumineux led bleu.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis NEW- Va-et-Vient.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Chargeurs USB A+A anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Chargeurs USB A+A.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Chargeurs USB A+C anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Chargeurs USB A+C.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande VMC anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande VMC anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande VMC anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande VMC anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande VMC bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande VMC.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants poussoirs anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants poussoirs anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants poussoirs anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants poussoirs anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants poussoirs bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants poussoirs.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Commande volets roulants.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Double poussoir anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Double poussoir anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Double poussoir anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Double poussoir bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Double va et vient anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Double va et vient anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Double va et vient anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Double va et vient anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Double va et vient bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Double va et vient.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Détecteur présence - mouvement anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Détecteur présence - mouvement anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Détecteur présence - mouvement bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Détecteur présence - mouvement.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Obturateur anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Obturateur.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T + RJ45 bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T + RJ45.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T 2 postes horizontaux anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T 2 postes horizontaux anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T 2 postes horizontaux anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T 2 postes horizontaux anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T 2 postes horizontaux bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T 2 postes horizontaux.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T double verticale bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T double verticale.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P+T.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- PC 2P.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Permutateur bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Poussoir anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Poussoir anthracite bornes V3.png"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-fabed68c95-1.zip",
+   "sha256": "9b76c0b7a8176636eb0554981df2b2fe7b0badaa2d3e267f584262f52ec6f898",
+   "taille": 83891482,
+   "nb": 155
+  },
+  {
+   "id": "le-fabed68c95-2",
+   "dossier": "Commande tertiaire - Gamme Ovalis",
+   "fichiers": [
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Poussoir anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Poussoir bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Poussoir lumineux anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Poussoir lumineux anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Poussoir lumineux anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Poussoir lumineux bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Poussoir porte étiquette bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Prise de communication RJ45 anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Prise de communication RJ45.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Simple allumage bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Simple allumage.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble anthracite V1 bornes V1.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble anthracite V1 bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble anthracite V1 bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble anthracite V2 bornes V1.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble anthracite V2 bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble anthracite V2 bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble anthracite bornes V1.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble bornes V1.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Sortie de câble.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et Vient  bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et Vient + PC 2P+T bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et Vient + PC 2P+T.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et Vient et poussoir anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et Vient et poussoir anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et Vient et poussoir anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et Vient et poussoir bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et vient lumineux V1 bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et vient lumineux V2 bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et vient lumineux anthracite V2 bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et vient lumineux anthracite V2 bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et vient lumineux anthracite V2 bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et vient lumineux anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et vient lumineux anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et vient lumineux anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et vient lumineux anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Va et vient lumineux.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Variateur de lumière anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Variateur de lumière anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Variateur de lumière anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Variateur de lumière anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Variateur de lumière bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- Variateur de lumière.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- permutateur anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- permutateur anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- permutateur anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- simple allumage anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- simple allumage anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- simple allumage anthracite bornes.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- simple allumage anthracite.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- va et vient anthracite bornes V2.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- va et vient anthracite bornes V3.png",
+    "LogEleec/Commande tertiaire - Gamme Ovalis/Schneider Ovalis Old- va et vient anthracite bornes.png"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-fabed68c95-2.zip",
+   "sha256": "840bd308b70bc29f83826f3c4c61c4e9482e6bac19e7410f156ae1661c5c679a",
+   "taille": 26834546,
+   "nb": 56
+  },
+  {
+   "id": "le-9bfdd90501",
+   "dossier": "Commande tertiaire - Jeedom",
+   "prefixes": [
+    "LogEleec/Commande tertiaire - Jeedom/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-9bfdd90501.zip",
+   "sha256": "49da11098847c9fcb95f9127ab89ce032ad70f50db87a62c0e76060bc629825b",
+   "taille": 286383,
+   "nb": 4
+  },
+  {
+   "id": "le-777fa62fd4",
+   "dossier": "Commande tertiaire - Wiser zigbee",
+   "prefixes": [
+    "LogEleec/Commande tertiaire - Wiser zigbee/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-777fa62fd4.zip",
+   "sha256": "85b819a9c7e2f3d8cb10aad58669bde274ec7f624ffe0b66d9d3e1ab73416c3f",
+   "taille": 28296780,
+   "nb": 40
+  },
+  {
+   "id": "le-c8d2b07c4f",
+   "dossier": "Commande tertiaire encastré divers",
+   "prefixes": [
+    "LogEleec/Commande tertiaire encastré divers/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-c8d2b07c4f.zip",
+   "sha256": "6aa7f8bb024bfc73b3c5917375c294e81ee0d8a52fcdf30cc2bf0f90101a1c15",
+   "taille": 1447374,
+   "nb": 44
+  },
+  {
+   "id": "le-9bc1746285",
+   "dossier": "Commande tertiaire saillie",
+   "prefixes": [
+    "LogEleec/Commande tertiaire saillie/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-9bc1746285.zip",
+   "sha256": "630cfafff2d3caf35dbea3c966ef0535fe3a536663fca8bac1bf93a6bb8faddb",
+   "taille": 3164120,
+   "nb": 30
+  },
+  {
+   "id": "le-d33962813f",
+   "dossier": "Compteurs énergie - AGCP",
+   "prefixes": [
+    "LogEleec/Compteurs énergie - AGCP/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-d33962813f.zip",
+   "sha256": "4709c8edc1cdb7a1564f07d112c5018b3773401a06275829562515a2dba0437d",
+   "taille": 9431498,
+   "nb": 15
+  },
+  {
+   "id": "le-da53533b1f",
+   "dossier": "Connecteurs - Prises",
+   "prefixes": [
+    "LogEleec/Connecteurs - Prises/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-da53533b1f.zip",
+   "sha256": "37ccdb6c87001e30429e337ce472790fe5f5226e07d5d9b89701fc2dd99877fa",
+   "taille": 648692,
+   "nb": 16
+  },
+  {
+   "id": "le-e1c8984cdc",
+   "dossier": "Cosses - Embouts - repères",
+   "prefixes": [
+    "LogEleec/Cosses - Embouts - repères/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-e1c8984cdc.zip",
+   "sha256": "6e6af27fb8d75b7e096676a34b4b33ca8f6d9892424fdbc6f2a50cbb43e434a5",
+   "taille": 596462,
+   "nb": 36
+  },
+  {
+   "id": "le-7f0419d9f2",
+   "dossier": "Couplages MAS",
+   "prefixes": [
+    "LogEleec/Couplages MAS/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-7f0419d9f2.zip",
+   "sha256": "70393d475a2ebb7fc589fdbf90c2be2c27656dc0563f8755bdaa419178a1973c",
+   "taille": 3515776,
+   "nb": 15
+  },
+  {
+   "id": "le-653e787e0c",
+   "dossier": "Courbes - Oscillogramme",
+   "prefixes": [
+    "LogEleec/Courbes - Oscillogramme/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-653e787e0c.zip",
+   "sha256": "a2ed8e57bdabb391f1f93ae9d107aa4a38263f423aa80bc623d924a0ecf8a586",
+   "taille": 540278,
+   "nb": 4
+  },
+  {
+   "id": "le-af993563f1",
+   "dossier": "Câbles et conducteurs - Câbles RJ",
+   "prefixes": [
+    "LogEleec/Câbles et conducteurs - Câbles RJ/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-af993563f1.zip",
+   "sha256": "8ca47dff9fd1c0b17af6c1d6917cee639f72738af3b6add4e5a6642a3d58939b",
+   "taille": 130533,
+   "nb": 10
+  },
+  {
+   "id": "le-aaa593c6c6",
+   "dossier": "Deltadore – Tyxal -Tydom",
+   "prefixes": [
+    "LogEleec/Deltadore – Tyxal -Tydom/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-aaa593c6c6.zip",
+   "sha256": "12c1332dd4192564ac1829299107d3df8d2dbcc97fd19d432059cf0d0e6ff232",
+   "taille": 6227879,
+   "nb": 95
+  },
+  {
+   "id": "le-6b19307670",
+   "dossier": "Développé",
+   "prefixes": [
+    "LogEleec/Développé/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-6b19307670.zip",
+   "sha256": "287f449f1e5fae42b319b3792f34af503ce133d3935739451d1b31d391581c1f",
+   "taille": 4160871,
+   "nb": 228
+  },
+  {
+   "id": "le-cfd1b8edac",
+   "dossier": "Ecrans",
+   "prefixes": [
+    "LogEleec/Ecrans/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-cfd1b8edac.zip",
+   "sha256": "1e14f094c7bcdc95902e653924e10cde380e7180beecc09578277d3257b53d94",
+   "taille": 491123,
+   "nb": 4
+  },
+  {
+   "id": "le-2a6cff1ee3",
+   "dossier": "Etanche Plexo",
+   "prefixes": [
+    "LogEleec/Etanche Plexo/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-2a6cff1ee3.zip",
+   "sha256": "34f837ffe928d9124298d0182fb2ad1a9650ff82b254a54215a3d82460ffba38",
+   "taille": 17124506,
+   "nb": 152
+  },
+  {
+   "id": "le-880f9551b1",
+   "dossier": "Etiquettes pour tableau électrique",
+   "prefixes": [
+    "LogEleec/Etiquettes pour tableau électrique/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-880f9551b1.zip",
+   "sha256": "ad9f87b14acb66934b9070d4f68f7843e6305ea86863a2b5bae5a3f1d76a5e20",
+   "taille": 202926,
+   "nb": 25
+  },
+  {
+   "id": "le-3973f14395",
+   "dossier": "Fusibles",
+   "prefixes": [
+    "LogEleec/Fusibles/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-3973f14395.zip",
+   "sha256": "0356a2e3fa3adfde67125f9955584646ba3be7aaa5aa61af14d648cfdfc97996",
+   "taille": 1221378,
+   "nb": 26
+  },
+  {
+   "id": "le-de31f4397d",
+   "dossier": "Fusibles - aM - gG",
+   "prefixes": [
+    "LogEleec/Fusibles - aM - gG/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-de31f4397d.zip",
+   "sha256": "de63113e37dcc4528deb6f4c21ceee2a0c6200976fd234de31daf5350899e243",
+   "taille": 1082617,
+   "nb": 23
+  },
+  {
+   "id": "le-fa29291024",
+   "dossier": "Gaines ICTA",
+   "prefixes": [
+    "LogEleec/Gaines ICTA/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-fa29291024.zip",
+   "sha256": "fc40ffc771cf5ca704d6eaaae9aee28710f51e0af75830caa36275d4dbe1ca59",
+   "taille": 101331,
+   "nb": 11
+  },
+  {
+   "id": "le-c1005ed703",
+   "dossier": "Grafcet",
+   "prefixes": [
+    "LogEleec/Grafcet/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-c1005ed703.zip",
+   "sha256": "d0477a322e85409978d3a46d2371e4dbade690290203fe1b85e81b14f9dd1af8",
+   "taille": 74858,
+   "nb": 40
+  },
+  {
+   "id": "le-f3262f50ed",
+   "dossier": "Habilitation",
+   "prefixes": [
+    "LogEleec/Habilitation/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f3262f50ed.zip",
+   "sha256": "6331f4ef3ed16bada69db67b938bdce1730823dacbec4d63ffb8381435d3672b",
+   "taille": 17873503,
+   "nb": 93
+  },
+  {
+   "id": "le-d3f345f411",
+   "dossier": "Haute tension",
+   "prefixes": [
+    "LogEleec/Haute tension/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-d3f345f411.zip",
+   "sha256": "b60d25bb61d36b460ec2ea88b2de276f276e8ea45de4d5750e355e000e9360b0",
+   "taille": 612442,
+   "nb": 68
+  },
+  {
+   "id": "le-38f108294f",
+   "dossier": "IRVE -Bornes - Prises",
+   "prefixes": [
+    "LogEleec/IRVE -Bornes - Prises/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-38f108294f.zip",
+   "sha256": "75513c674b3c715fd1f4ca93784c29ea324965f992659914cef4c73d00d22821",
+   "taille": 1421225,
+   "nb": 20
+  },
+  {
+   "id": "le-d206df1ba2",
+   "dossier": "Jeedom",
+   "prefixes": [
+    "LogEleec/Jeedom/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-d206df1ba2.zip",
+   "sha256": "ddb833759897e5926f3e4417816d96eea72788509cb5d6273d40d23afc73fda3",
+   "taille": 1050957,
+   "nb": 8
+  },
+  {
+   "id": "le-afa53a7737",
+   "dossier": "KNX",
+   "prefixes": [
+    "LogEleec/KNX/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-afa53a7737.zip",
+   "sha256": "f2585ea79716dbf0f85554ed21de0dae7f9c370bba657ecf34f6ca81fb64a4b1",
+   "taille": 12819142,
+   "nb": 207
+  },
+  {
+   "id": "le-f020bb625d",
+   "dossier": "KNX Hager - TEBIS - Coviva",
+   "prefixes": [
+    "LogEleec/KNX Hager - TEBIS - Coviva/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f020bb625d.zip",
+   "sha256": "8e5508d6cbb10114ced61ddeb19f45eac7c67feb654146b0b0033514b104b704",
+   "taille": 8924360,
+   "nb": 209
+  },
+  {
+   "id": "le-660eedba4f",
+   "dossier": "KNX Legrand",
+   "prefixes": [
+    "LogEleec/KNX Legrand/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-660eedba4f.zip",
+   "sha256": "78db3fe1e37352402abd8294285a61a4a13cd9543e5e0e943f18de0bf89dd187",
+   "taille": 3527536,
+   "nb": 25
+  },
+  {
+   "id": "le-03e337f38d",
+   "dossier": "KNX Schneider",
+   "prefixes": [
+    "LogEleec/KNX Schneider/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-03e337f38d.zip",
+   "sha256": "850e47205db4bfbf5ac8c1ac29762e12261148a418abb1c6ffba06f9cc6bbae1",
+   "taille": 5235273,
+   "nb": 75
+  },
+  {
+   "id": "le-cce062a345",
+   "dossier": "KNX Zennio",
+   "prefixes": [
+    "LogEleec/KNX Zennio/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-cce062a345.zip",
+   "sha256": "9b8fad8caa097dfc7956320e77a41e72e16cf8639e4737fcb8172fbd89de333b",
+   "taille": 1958315,
+   "nb": 19
+  },
+  {
+   "id": "le-0bf3d1de57",
+   "dossier": "Ladder",
+   "prefixes": [
+    "LogEleec/Ladder/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-0bf3d1de57.zip",
+   "sha256": "4c9028fa40cb9347797eb69640bb2918175703a5a0c588fdfa3d555195f2d833",
+   "taille": 85307,
+   "nb": 39
+  },
+  {
+   "id": "le-d2bf920189",
+   "dossier": "LogEleec",
+   "prefixes": [
+    "LogEleec/LogEleec/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-d2bf920189.zip",
+   "sha256": "f79e16cb2ec3ab057247aaa45b1feaef3d7231111c4ac57a4077c44b29fc4b19",
+   "taille": 23772140,
+   "nb": 491
+  },
+  {
+   "id": "le-67ac2e9ab4",
+   "dossier": "Modulaire",
+   "prefixes": [
+    "LogEleec/Modulaire/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-67ac2e9ab4.zip",
+   "sha256": "8e06e9f82bb94675c2d435417d5725d49d7930f4c17e901c3b0d700928183f04",
+   "taille": 4876303,
+   "nb": 143
+  },
+  {
+   "id": "le-6dfcd18c7b",
+   "dossier": "Modulaire - Appareillage",
+   "prefixes": [
+    "LogEleec/Modulaire - Appareillage/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-6dfcd18c7b.zip",
+   "sha256": "f8df1a799daa26334d4f876ab6dc8f65c24a9633ec07d1d1d38f122b8b16f180",
+   "taille": 12416667,
+   "nb": 234
+  },
+  {
+   "id": "le-f68d0de06f",
+   "dossier": "Modulaire - Protections mono tri tétra",
+   "prefixes": [
+    "LogEleec/Modulaire - Protections mono tri tétra/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f68d0de06f.zip",
+   "sha256": "73f14fe8948749d0766a344f2772be78a9be12d2b65d06760dd064a0d2d2acd9",
+   "taille": 73556279,
+   "nb": 720
+  },
+  {
+   "id": "le-c61f31b3c5",
+   "dossier": "Modulaire - Tableaux électriques",
+   "prefixes": [
+    "LogEleec/Modulaire - Tableaux électriques/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-c61f31b3c5.zip",
+   "sha256": "800e150f316a7b3a801c6fd15383ea9aadf2f7fe3fe24c26235adc5768d191b7",
+   "taille": 2861523,
+   "nb": 47
+  },
+  {
+   "id": "le-cda7100e9a",
+   "dossier": "Moteurs industriels",
+   "prefixes": [
+    "LogEleec/Moteurs industriels/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-cda7100e9a.zip",
+   "sha256": "ccee7566a7a2a99040f7aee676d29863a9df6bedb59fcd6be8b0f8b1dbd339ab",
+   "taille": 2166763,
+   "nb": 20
+  },
+  {
+   "id": "le-a8954f3692",
+   "dossier": "My Home Legrand",
+   "prefixes": [
+    "LogEleec/My Home Legrand/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-a8954f3692.zip",
+   "sha256": "44bca9d04db142b5070806effab9d118db5743de5fcd2f3891f3b2cb5b03b76f",
+   "taille": 190489,
+   "nb": 4
+  },
+  {
+   "id": "le-bb557adda3",
+   "dossier": "NOUVEAUX SYMBOLES",
+   "prefixes": [
+    "LogEleec/NOUVEAUX SYMBOLES/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-bb557adda3.zip",
+   "sha256": "81e51ef4636005f260f4f28b01ef5088103c5d9a86783c328d2f313bf0a1c3bf",
+   "taille": 1953255,
+   "nb": 50
+  },
+  {
+   "id": "le-f101b31e67-1",
+   "dossier": "Panneaux Bois",
+   "fichiers": [
+    "LogEleec/Panneaux Bois/Afromosia.bmp",
+    "LogEleec/Panneaux Bois/Avodir%e9.bmp",
+    "LogEleec/Panneaux Bois/Avodir_e9.bmp",
+    "LogEleec/Panneaux Bois/Bouleau uni d'Europe.bmp",
+    "LogEleec/Panneaux Bois/Bouleau uni d_Europe.bmp",
+    "LogEleec/Panneaux Bois/Ch%eane.bmp",
+    "LogEleec/Panneaux Bois/Ch_eane.bmp",
+    "LogEleec/Panneaux Bois/Charme.bmp",
+    "LogEleec/Panneaux Bois/Chata%eegner.bmp",
+    "LogEleec/Panneaux Bois/Chata_eegner.bmp",
+    "LogEleec/Panneaux Bois/Chêane.bmp",
+    "LogEleec/Panneaux Bois/Cypr%e9s.bmp",
+    "LogEleec/Panneaux Bois/Cypr_e9s.bmp",
+    "LogEleec/Panneaux Bois/Epicea.bmp",
+    "LogEleec/Panneaux Bois/Erable mouchet%e9.bmp",
+    "LogEleec/Panneaux Bois/Erable mouchet_e9.bmp",
+    "LogEleec/Panneaux Bois/Erable sycomore.bmp"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f101b31e67-1.zip",
+   "sha256": "4d1cd0e049b84c6659de7394e861b7f54516228f4dee48684a77748d52a2b150",
+   "taille": 81891552,
+   "nb": 17
+  },
+  {
+   "id": "le-f101b31e67-2",
+   "dossier": "Panneaux Bois",
+   "fichiers": [
+    "LogEleec/Panneaux Bois/Fr%eane blanc.bmp",
+    "LogEleec/Panneaux Bois/Fr_eane blanc.bmp",
+    "LogEleec/Panneaux Bois/Fromager.bmp",
+    "LogEleec/Panneaux Bois/Houx.bmp",
+    "LogEleec/Panneaux Bois/Koto.bmp",
+    "LogEleec/Panneaux Bois/Limba.bmp",
+    "LogEleec/Panneaux Bois/Marronier.bmp",
+    "LogEleec/Panneaux Bois/Movingui.bmp",
+    "LogEleec/Panneaux Bois/Pin laricio.bmp",
+    "LogEleec/Panneaux Bois/Pin maritime.bmp",
+    "LogEleec/Panneaux Bois/Pin weymouth.bmp",
+    "LogEleec/Panneaux Bois/Ramin.bmp",
+    "LogEleec/Panneaux Bois/Samba.bmp",
+    "LogEleec/Panneaux Bois/Sapin.bmp",
+    "LogEleec/Panneaux Bois/Sen.bmp"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f101b31e67-2.zip",
+   "sha256": "de6fd9a776f0cd6aa75dbcb8f7414fc144ec353a0713ca4f42d52c09f3489fd2",
+   "taille": 82310616,
+   "nb": 15
+  },
+  {
+   "id": "le-f101b31e67-3",
+   "dossier": "Panneaux Bois",
+   "fichiers": [
+    "LogEleec/Panneaux Bois/Tilleul.bmp",
+    "LogEleec/Panneaux Bois/Zebrano.bmp",
+    "LogEleec/Panneaux Bois/h%eatre.bmp",
+    "LogEleec/Panneaux Bois/h_eatre.bmp",
+    "LogEleec/Panneaux Bois/planche 2.jpg",
+    "LogEleec/Panneaux Bois/planche.jpg",
+    "LogEleec/Panneaux Bois/planche.png",
+    "LogEleec/Panneaux Bois/platine.bmp",
+    "LogEleec/Panneaux Bois/platine.png"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f101b31e67-3.zip",
+   "sha256": "f0065e3bb44480b2c6b7274280284d332103b124c710f6457a90fb465d6671f0",
+   "taille": 30048207,
+   "nb": 9
+  },
+  {
+   "id": "le-75deacfbc1",
+   "dossier": "Panneaux photovoltaique",
+   "prefixes": [
+    "LogEleec/Panneaux photovoltaique/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-75deacfbc1.zip",
+   "sha256": "0a51bc112ee60f01eaaa6b509ac611a643abfb4e929bc86e2d65da410f17c7aa",
+   "taille": 1613549,
+   "nb": 47
+  },
+  {
+   "id": "le-0eea2c2438",
+   "dossier": "Panneaux photovoltaiques - Eolien",
+   "prefixes": [
+    "LogEleec/Panneaux photovoltaiques - Eolien/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-0eea2c2438.zip",
+   "sha256": "d3bb562019264ddd223f03d514e58b193578634ed3c86e7b9e542d5e9af32b0c",
+   "taille": 1891913,
+   "nb": 48
+  },
+  {
+   "id": "le-87ad399cc9",
+   "dossier": "Panneaux signalisation",
+   "prefixes": [
+    "LogEleec/Panneaux signalisation/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-87ad399cc9.zip",
+   "sha256": "f0949715826ba97a52dfd70062b7f374ad2f21a0576218de11c2676642242aa7",
+   "taille": 1628902,
+   "nb": 98
+  },
+  {
+   "id": "le-c0a7f3a70c",
+   "dossier": "Panneaux signalisation - Pictogrammes",
+   "prefixes": [
+    "LogEleec/Panneaux signalisation - Pictogrammes/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-c0a7f3a70c.zip",
+   "sha256": "6fb7c912e6610b9d84e71dcd3886c108611286ede158833f0ff13931f64cff35",
+   "taille": 2404565,
+   "nb": 98
+  },
+  {
+   "id": "le-f9fcd8c232",
+   "dossier": "Personnage",
+   "prefixes": [
+    "LogEleec/Personnage/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f9fcd8c232.zip",
+   "sha256": "4d6f6aa05d9195ed0630d574b6cb32f97ac9dcb806ef9b0bff229e66b9f0443b",
+   "taille": 176796,
+   "nb": 2
+  },
+  {
+   "id": "le-41774eb842",
+   "dossier": "Philips Hue",
+   "prefixes": [
+    "LogEleec/Philips Hue/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-41774eb842.zip",
+   "sha256": "49470da0ba7d2b10be1a041f35090bdf5eff537c606934f703848e44d64b35fb",
+   "taille": 26650842,
+   "nb": 36
+  },
+  {
+   "id": "le-6bdc3eceea",
+   "dossier": "Phoenix Contact",
+   "prefixes": [
+    "LogEleec/Phoenix Contact/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-6bdc3eceea.zip",
+   "sha256": "fe702877c708235afe7ca78f3023dc8246d6f7bd68cfcdf4080855e91f4c7c85",
+   "taille": 1168943,
+   "nb": 6
+  },
+  {
+   "id": "le-52cdcef598-1",
+   "dossier": "Platine grille",
+   "fichiers": [
+    "LogEleec/Platine grille/105500.jpg",
+    "LogEleec/Platine grille/2023 - Grille Plaque perforée Legrand V3.png",
+    "LogEleec/Platine grille/Afromosia.bmp",
+    "LogEleec/Platine grille/Avodir%e9.bmp",
+    "LogEleec/Platine grille/Avodir_e9.bmp",
+    "LogEleec/Platine grille/Bouleau uni d'Europe.bmp",
+    "LogEleec/Platine grille/Bouleau uni d_Europe.bmp",
+    "LogEleec/Platine grille/Boîte cloisons sèches Ecobatibox 1 poste.png",
+    "LogEleec/Platine grille/Ch%eane.bmp",
+    "LogEleec/Platine grille/Ch_eane.bmp",
+    "LogEleec/Platine grille/Charme.bmp",
+    "LogEleec/Platine grille/Chata%eegner.bmp",
+    "LogEleec/Platine grille/Chata_eegner.bmp",
+    "LogEleec/Platine grille/Chêane.bmp",
+    "LogEleec/Platine grille/Couvercle goulotte bleu SAS Sterling.png",
+    "LogEleec/Platine grille/Couvercle goulotte gris SAS Sterling.png",
+    "LogEleec/Platine grille/Couvercle goulotte noire SAS Sterling.png",
+    "LogEleec/Platine grille/Cypr%e9s.bmp",
+    "LogEleec/Platine grille/Cypr_e9s.bmp",
+    "LogEleec/Platine grille/Epicea.bmp",
+    "LogEleec/Platine grille/Erable mouchet%e9.bmp",
+    "LogEleec/Platine grille/Erable mouchet_e9.bmp",
+    "LogEleec/Platine grille/Erable sycomore.bmp",
+    "LogEleec/Platine grille/Etiquette VMC.png",
+    "LogEleec/Platine grille/Etiquette chauffage.png",
+    "LogEleec/Platine grille/Etiquette chauffe eau.png",
+    "LogEleec/Platine grille/Etiquette congelateur.png",
+    "LogEleec/Platine grille/Etiquette cuisiniere.png",
+    "LogEleec/Platine grille/Etiquette eclairage.png",
+    "LogEleec/Platine grille/Etiquette four.png",
+    "LogEleec/Platine grille/Etiquette four2.png",
+    "LogEleec/Platine grille/Etiquette lave vaisselle.png",
+    "LogEleec/Platine grille/Etiquette lavelinge.png",
+    "LogEleec/Platine grille/Etiquette onoff.png",
+    "LogEleec/Platine grille/Etiquette ordinateur.png",
+    "LogEleec/Platine grille/Etiquette plancher chauffant.png",
+    "LogEleec/Platine grille/Etiquette prise de courant.png",
+    "LogEleec/Platine grille/Etiquette refrigerateur.png",
+    "LogEleec/Platine grille/Etiquette sonnerie.png",
+    "LogEleec/Platine grille/Etiquette volets roulants.png"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-52cdcef598-1.zip",
+   "sha256": "b4789ad99cdb3b5f185890989ef97324482213f7281fcace9d775712ec18398a",
+   "taille": 82285425,
+   "nb": 40
+  },
+  {
+   "id": "le-52cdcef598-2",
+   "dossier": "Platine grille",
+   "fichiers": [
+    "LogEleec/Platine grille/Fr%eane blanc.bmp",
+    "LogEleec/Platine grille/Fr_eane blanc.bmp",
+    "LogEleec/Platine grille/Fromager.bmp",
+    "LogEleec/Platine grille/Goulotte Schneider.png",
+    "LogEleec/Platine grille/Goulotte bleue SAS Sterling.png",
+    "LogEleec/Platine grille/Goulotte grise SAS Sterling.png",
+    "LogEleec/Platine grille/Goulotte noire SAS Sterling.png",
+    "LogEleec/Platine grille/Grille Lina 400x300.png",
+    "LogEleec/Platine grille/Grille Lina 500x400.png",
+    "LogEleec/Platine grille/Grille Lina 600x400.png",
+    "LogEleec/Platine grille/Grille Lina 700x500 V2.png",
+    "LogEleec/Platine grille/Grille Lina 700x500 V3.png",
+    "LogEleec/Platine grille/Grille Lina 700x500.png",
+    "LogEleec/Platine grille/Houx.bmp",
+    "LogEleec/Platine grille/ICTA vertical.png",
+    "LogEleec/Platine grille/Inserts blancs.JPG",
+    "LogEleec/Platine grille/Koto.bmp",
+    "LogEleec/Platine grille/Limba.bmp",
+    "LogEleec/Platine grille/Marronier.bmp",
+    "LogEleec/Platine grille/Movingui.bmp",
+    "LogEleec/Platine grille/Pin laricio.bmp",
+    "LogEleec/Platine grille/Pin maritime.bmp",
+    "LogEleec/Platine grille/Pin weymouth.bmp",
+    "LogEleec/Platine grille/Rail DIN symétrique avec oblongs Legrand 047722.png",
+    "LogEleec/Platine grille/Rail droit.png",
+    "LogEleec/Platine grille/Rail gauche.png",
+    "LogEleec/Platine grille/Rail grand.png",
+    "LogEleec/Platine grille/Rail moyen.png",
+    "LogEleec/Platine grille/Rail perforé.png",
+    "LogEleec/Platine grille/Rail petit.png",
+    "LogEleec/Platine grille/Ramin.bmp",
+    "LogEleec/Platine grille/Samba.bmp",
+    "LogEleec/Platine grille/Sapin.bmp",
+    "LogEleec/Platine grille/Schneider NSYS3D8630 fermée.png",
+    "LogEleec/Platine grille/Schneider NSYS3D8630 ouvert.png",
+    "LogEleec/Platine grille/Sen.bmp",
+    "LogEleec/Platine grille/Support tableau 13 modules 1 rangée.png",
+    "LogEleec/Platine grille/Support tableau 13 modules 2 rangées.png",
+    "LogEleec/Platine grille/Support tableau 13 modules 3 rangées.png"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-52cdcef598-2.zip",
+   "sha256": "09de82e03b5c359930f95105d75b29e43c97bd5bfc2c8d7566ca6870cd5f215a",
+   "taille": 83844054,
+   "nb": 39
+  },
+  {
+   "id": "le-52cdcef598-3",
+   "dossier": "Platine grille",
+   "fichiers": [
+    "LogEleec/Platine grille/Support tableau 13 modules 4 rangées 4K.png",
+    "LogEleec/Platine grille/Support tableau 13 modules 4 rangées HD.png",
+    "LogEleec/Platine grille/Support tableau 13 modules 4 rangées.png",
+    "LogEleec/Platine grille/Tableau 1 module.png",
+    "LogEleec/Platine grille/Tableau 2 modules.png",
+    "LogEleec/Platine grille/Tilleul.bmp",
+    "LogEleec/Platine grille/Zebrano.bmp",
+    "LogEleec/Platine grille/cache tableau 13 mdules 2 rangÃ©es sans Ã©tiquette.png",
+    "LogEleec/Platine grille/cache tableau 13 mdules 2 rangées.png",
+    "LogEleec/Platine grille/cache tableau 13 modules 1 rangée.png",
+    "LogEleec/Platine grille/cache tableau 13 modules 3 rangées.png",
+    "LogEleec/Platine grille/cache tableau 13 modules 4 rangées.png",
+    "LogEleec/Platine grille/gaine 16.png",
+    "LogEleec/Platine grille/gaine 20.png",
+    "LogEleec/Platine grille/gaine 25.png",
+    "LogEleec/Platine grille/gaine 32.png",
+    "LogEleec/Platine grille/gaine 40.png",
+    "LogEleec/Platine grille/gaine 50.png",
+    "LogEleec/Platine grille/gaine 63.png",
+    "LogEleec/Platine grille/gaine icta.png",
+    "LogEleec/Platine grille/goulotte lina grande.png",
+    "LogEleec/Platine grille/goulotte lina moyenne.png",
+    "LogEleec/Platine grille/goulotte lina petite.png",
+    "LogEleec/Platine grille/h%eatre.bmp",
+    "LogEleec/Platine grille/h_eatre.bmp",
+    "LogEleec/Platine grille/knx.png",
+    "LogEleec/Platine grille/planche 2.jpg",
+    "LogEleec/Platine grille/planche.jpg",
+    "LogEleec/Platine grille/platine.bmp"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-52cdcef598-3.zip",
+   "sha256": "908acca4d4826218319262d39b462a802c033699bf0ccaf503f9c6853b1932a7",
+   "taille": 27549942,
+   "nb": 29
+  },
+  {
+   "id": "le-f4094ce3ad",
+   "dossier": "Pneumatique",
+   "prefixes": [
+    "LogEleec/Pneumatique/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-f4094ce3ad.zip",
+   "sha256": "de0bda4c734e3442e6273fc9112faa3c5019031d88363eaf5e63c5e117201165",
+   "taille": 170045,
+   "nb": 11
+  },
+  {
+   "id": "le-9cff0f01aa",
+   "dossier": "Presse-étoupes",
+   "prefixes": [
+    "LogEleec/Presse-étoupes/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-9cff0f01aa.zip",
+   "sha256": "79c61ee7b63ae31f1ec40ca1a70b32b0674228d349caba50eec955ffcb4b9d82",
+   "taille": 269781,
+   "nb": 29
+  },
+  {
+   "id": "le-7fd661b839",
+   "dossier": "Prises - Prises Hypra - Fiches secteur",
+   "prefixes": [
+    "LogEleec/Prises - Prises Hypra - Fiches secteur/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-7fd661b839.zip",
+   "sha256": "f7dd16e66721a07aa843fbdffbd49692e2ecc042d83f8d5efdbc26feff43073b",
+   "taille": 5930331,
+   "nb": 43
+  },
+  {
+   "id": "le-445fdd4729",
+   "dossier": "Prises Hypra",
+   "prefixes": [
+    "LogEleec/Prises Hypra/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-445fdd4729.zip",
+   "sha256": "e6821b298b382aec757603aca24d19f240c2c06bc020b51f78902331b32b9294",
+   "taille": 2429332,
+   "nb": 27
+  },
+  {
+   "id": "le-05114061cc",
+   "dossier": "Protections",
+   "prefixes": [
+    "LogEleec/Protections/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-05114061cc.zip",
+   "sha256": "f52b52a1a157792a515d7d2b8367e44888fe7604cca0dc4a5a4494ff9d83f7c1",
+   "taille": 25468756,
+   "nb": 395
+  },
+  {
+   "id": "le-fe46469391",
+   "dossier": "Recepteurs",
+   "prefixes": [
+    "LogEleec/Recepteurs/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-fe46469391.zip",
+   "sha256": "9447933a77a1275da251479f9ceab6d30d5ee207d35e03a2205db9c870ea3fa9",
+   "taille": 8142770,
+   "nb": 116
+  },
+  {
+   "id": "le-72bc62763b",
+   "dossier": "Relais SONOFF",
+   "prefixes": [
+    "LogEleec/Relais SONOFF/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-72bc62763b.zip",
+   "sha256": "5f68ce880bc1e7886b9026c2eae5e830e9409a1f8e7e2d37d26de534250676a6",
+   "taille": 1075428,
+   "nb": 3
+  },
+  {
+   "id": "le-27c79ccfd3",
+   "dossier": "Rexel energeasy connect",
+   "prefixes": [
+    "LogEleec/Rexel energeasy connect/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-27c79ccfd3.zip",
+   "sha256": "f03a3553ef0d998de16c03d7a1268e05fd7c5cf7bc5d44d795b18893b03a8439",
+   "taille": 329315,
+   "nb": 10
+  },
+  {
+   "id": "le-7118cd4734",
+   "dossier": "Récepteurs",
+   "prefixes": [
+    "LogEleec/Récepteurs/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-7118cd4734.zip",
+   "sha256": "06f349f259f2ddb3fbd0fb243827874dcdf335af17c17064795df16db59cb0c2",
+   "taille": 12378322,
+   "nb": 109
+  },
+  {
+   "id": "le-9cefb488ae",
+   "dossier": "Réseau informatique",
+   "prefixes": [
+    "LogEleec/Réseau informatique/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-9cefb488ae.zip",
+   "sha256": "06214566f809d9aa0bc7cc81497ee0b50b5d2e6e7ae9c713df80cc24129d5923",
+   "taille": 781815,
+   "nb": 16
+  },
+  {
+   "id": "le-1f82876b77",
+   "dossier": "Schéma symboles développé",
+   "prefixes": [
+    "LogEleec/Schéma symboles développé/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-1f82876b77.zip",
+   "sha256": "e50d8501f3339c6bedf5f7cbd6eb6ba446c468f8d8e179a4f916436b29515a7b",
+   "taille": 1217037,
+   "nb": 139
+  },
+  {
+   "id": "le-87750473b9",
+   "dossier": "Schémas de liaisons à la terre SLT",
+   "prefixes": [
+    "LogEleec/Schémas de liaisons à la terre SLT/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-87750473b9.zip",
+   "sha256": "4902a19c585e636ae594c51f558333c88b53ec1daad8da6b3029269e00169496",
+   "taille": 427063,
+   "nb": 12
+  },
+  {
+   "id": "le-173743be0e",
+   "dossier": "Schémas symboles architecturaux",
+   "prefixes": [
+    "LogEleec/Schémas symboles architecturaux/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-173743be0e.zip",
+   "sha256": "b1d9482aa0fbc9127f2e282128384331c75c39f2a17470ab2a5081663f87b65b",
+   "taille": 913226,
+   "nb": 85
+  },
+  {
+   "id": "le-1f6d03a96d",
+   "dossier": "Tubes IRL",
+   "prefixes": [
+    "LogEleec/Tubes IRL/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-1f6d03a96d.zip",
+   "sha256": "6f86d7901a0c3c01a5760f7607ad1c2cecb933157130c763d954f25f183fe682",
+   "taille": 13105,
+   "nb": 14
+  },
+  {
+   "id": "le-73c91c0053",
+   "dossier": "Variateurs",
+   "prefixes": [
+    "LogEleec/Variateurs/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-73c91c0053.zip",
+   "sha256": "d502075f30537218b21425b3dcaa291d4674f881660c857f4fc0bacf26a12a38",
+   "taille": 1541886,
+   "nb": 22
+  },
+  {
+   "id": "le-df9ff087dc",
+   "dossier": "Variateurs de vitesse - Démarreurs",
+   "prefixes": [
+    "LogEleec/Variateurs de vitesse - Démarreurs/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-df9ff087dc.zip",
+   "sha256": "17d4ec599856e8bda37059ddeda516546b526d9ec21e601e4aed7a2bb6a8c876",
+   "taille": 1448965,
+   "nb": 25
+  },
+  {
+   "id": "le-3ba7c66600",
+   "dossier": "Visserie",
+   "prefixes": [
+    "LogEleec/Visserie/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-3ba7c66600.zip",
+   "sha256": "3d8c3ebcdcdaae255043b421c8d1415f18ff1bfa825473244f7b69549e7c63d1",
+   "taille": 341832,
+   "nb": 9
+  },
+  {
+   "id": "le-d75ba0986c",
+   "dossier": "Voyants",
+   "prefixes": [
+    "LogEleec/Voyants/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-d75ba0986c.zip",
+   "sha256": "639a906f89b4e2826e69e089e716ced15b853ee19829274b960399c62b42155b",
+   "taille": 2125161,
+   "nb": 76
+  },
+  {
+   "id": "le-fc2faf2d2e",
+   "dossier": "ampoule",
+   "prefixes": [
+    "LogEleec/ampoule/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-fc2faf2d2e.zip",
+   "sha256": "1d7e45a320c5e8c4a7d2faa838511952c89e226b37afb522b22dde58286e622d",
+   "taille": 1606780,
+   "nb": 63
+  },
+  {
+   "id": "le-ec946cc7d6",
+   "dossier": "architectural",
+   "prefixes": [
+    "LogEleec/architectural/"
+   ],
+   "auDemarrage": false,
+   "fichier": "le-ec946cc7d6.zip",
+   "sha256": "39c79f6258e3f0d8f0d69b5e1c4b94d57cf8eaebb1059303edc3b9e9233db62c",
+   "taille": 609494,
+   "nb": 65
+  },
+  {
+   "id": "base-index",
+   "fichiers": [
+    "SIMELEC/js/library-data.js"
+   ],
+   "auDemarrage": true,
+   "fichier": "base-index.zip",
+   "sha256": "6dbd3db8c52d01414f9cc58bc8cd1efaa8e9ecb0625646bc64aa65b3985c7e8f",
+   "taille": 300974,
+   "nb": 1
+  }
+ ]
+}
