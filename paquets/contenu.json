@@ -1,6 +1,6 @@
 {
  "format": 1,
- "genere": "2026-12-16T13:40:45Z",
+ "genere": "2026-12-22T09:13:19Z",
  "base": "https://raw.githubusercontent.com/Arduino15650/simelec-contenu/main/paquets/",
  "paquets": [
   {
@@ -10,9 +10,9 @@
    ],
    "auDemarrage": true,
    "fichier": "base-qet.zip",
-   "sha256": "4ffeb90e6c5c6eb88510abfa0cb342b528f48bcf862352a4725630746445c160",
-   "taille": 20557651,
-   "nb": 189
+   "sha256": "bd8acbfbf5c1c102e982c1f002ea83426c4162ee0842cb8d1d61c1f0ced9df2c",
+   "taille": 20948185,
+   "nb": 190
   },
   {
    "id": "base-bibliotheque",
